@@ -26,7 +26,7 @@ It's the same line in bash, zsh, fish and dash. You get a window if there's a di
 | `--answers FILE --yes` | unattended install from an answers file |
 | `--test` | click through everything, nothing is changed |
 
-Add flags like this: `curl -fsSL .../install.sh | sh -s -- --tui`. Single dash (`-tui`, `-gui`) works too.
+Add flags after `-s --`, like `curl -fsSL .../install.sh | sh -s -- --tui` (plain `| sh --test` won't work, sh eats the flag). Single dash (`-tui`, `-gui`) works too.
 
 The installer looks for servers you already have (Ollama, Whisper, image and voice servers) and lets you pick them with one keypress, or install things locally, or use an online provider. It can also install onto another machine over SSH.
 
