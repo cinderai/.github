@@ -83,7 +83,7 @@ Clone `cinder` and `cinder-ui` side by side, the bot reads files from its neighb
 
 ## How it was made
 
-Almost all of this project was written by AI (Claude), with sev steering, testing and deciding what to build. It's tested and it runs a real bot every day, but expect rough edges, and read the code before you trust it with anything important.
+About half of this project was written by AI (Claude), with sev steering, testing and deciding what to build. It's tested and it runs a real bot every day, but expect rough edges, and read the code before you trust it with anything important.
 
 ## Contributing
 
