@@ -81,6 +81,10 @@ Clone `cinder` and `cinder-ui` side by side, the bot reads files from its neighb
 - A Discord bot token
 - Somewhere to run a chat model: your own Ollama, a GPU box, or an online provider. A small CPU-only box works with a small model, it's just slower.
 
+## How it was made
+
+Almost all of this project was written by AI (Claude), with sev steering, testing and deciding what to build. It's tested and it runs a real bot every day, but expect rough edges, and read the code before you trust it with anything important.
+
 ## Contributing
 
 Each repo has a CONTRIBUTING.md. Changes go in through pull requests.
